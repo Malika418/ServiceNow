@@ -102,8 +102,3 @@ This Standard Operating Procedure (SOP) documents the end-to-end process for cre
 - Verify resolution before closing tickets to prevent reopens.
 - Maintain consistent documentation for audit and knowledge-sharing purposes.
 
-
-
-🎥 **Loom Walkthrough:**  
-https://loom.com/share/aef536885dc94270a8a199af4e1b3008
-
