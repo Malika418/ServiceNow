@@ -27,58 +27,67 @@ This Standard Operating Procedure (SOP) documents the end-to-end process for cre
 ---
 
 ### **1. Access Incident Management**
-**Timestamp:** 0:01  
 
 - Log in to ServiceNow.
 - Navigate to **All → Incidents**.
 - Review existing incident tickets.
 
+<img width="1466" height="766" alt="1" src="https://github.com/user-attachments/assets/8ea2682f-0302-49b7-ac28-3990d62695d8" />
+
+  
+
 ---
 
 ### **2. Create a New Incident**
-**Timestamp:** 0:25  
-
+ 
 - Click **New** to open a blank incident form.
 - Complete all required fields.
+
+<img width="1463" height="547" alt="2" src="https://github.com/user-attachments/assets/a322de59-031f-464a-b726-bc73b479915a" />
+
+  
 
 ---
 
 ### **3. Enter Incident Details**
-**Timestamp:** 0:36  
-
+  
 - Add a clear **Short Description** (e.g., *User Password Lockout*).
 - Use related records or search options when applicable.
+
+<img width="1466" height="798" alt="3" src="https://github.com/user-attachments/assets/26e74780-75f3-439d-b2d3-85f7001f6235" />
 
 ---
 
 ### **4. Document Actions Taken**
-**Timestamp:** 1:14  
-
+ 
 - Record troubleshooting steps in **Comments / Work Notes**.
 - Example:
-  > Reset user password and issued temporary credentials for initial login.
+> Reset user password and issued temporary credentials for initial login.
+
+<img width="1464" height="791" alt="4" src="https://github.com/user-attachments/assets/8813bb6a-0430-41f1-82b4-73c72e6c6606" />
 
 ---
 
-### **5. Perform Password Reset**
-**Timestamp:** 1:44  
+### **5. Perform Password Reset** 
 
 - Enter the old and new passwords in the appropriate fields.
 - Confirm the new password matches the confirmation value.
 
+<img width="1463" height="791" alt="5" src="https://github.com/user-attachments/assets/0525e0dd-281f-450a-a9d2-e594c71ebcc0" />
+
 ---
 
 ### **6. Submit and Resolve the Incident**
-**Timestamp:** 2:28  
-
+ 
 - Click **Submit** to save the ticket.
 - Select **Resolve** once the issue is fully addressed.
+
+<img width="1470" height="956" alt="6" src="https://github.com/user-attachments/assets/602f07ef-ab07-4ea7-b8aa-531638b5f4d3" />
 
 ---
 
 ### **7. Ticket Management Awareness**
-**Timestamp:** 2:40  
-
+ 
 - Understand help desk ticket types, including:
   - Incidents
   - SCTASKs
